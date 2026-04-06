@@ -1,0 +1,10 @@
+[package]
+name        = "synchronize"
+description = "Synchronization types which may or may not be useful"
+version     = "1.0.0"
+edition     = "2024"
+authors     = ["Gabriel A. Lugo-Maldonado <me@gtlugo.com>"]
+license     = "MIT OR Apache-2.0"
+keywords    = ["sync", "synchronize"]
+categories  = ["data-structures", "concurrency"]
+repository  = "https://github.com/GTLugo/synchronize"
